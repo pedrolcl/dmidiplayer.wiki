@@ -1,5 +1,6 @@
-Welcome to the dmidiplayer wiki!
+# Welcome to the dmidiplayer wiki!
 
-[en](en/index.md)
-[es](es/index.md)
+[en](/en/index.md)
+
+[es](/es/index.md)
 

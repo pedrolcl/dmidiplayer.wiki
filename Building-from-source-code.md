@@ -79,7 +79,7 @@ $ cd dmidiplayer
 $ mkdir build
 ~~~
 
-Second, invoke cmake providing the Qt5 and Drumstick directories (unless you have installed Drumstick in your system).
+Second, invoke cmake providing the Qt and Drumstick directories (unless you have installed Drumstick in your system).
 
 ~~~
 $ pwd

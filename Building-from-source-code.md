@@ -141,6 +141,8 @@ You need on all platforms Qt6 (default) or Qt5 (deprecated). Depending on your o
 * [Qt6](https://doc.qt.io/qt-6/supported-platforms.html)
 * [Qt5](https://doc.qt.io/qt-5/supported-platforms.html)
 
+[uchardet >= 0.0.8](https://www.freedesktop.org/wiki/Software/uchardet/) is also required.
+
 #### Linux
 On Linux, The GCC compiler is provided by your Linux distro. dmidiplayer depends on some 3rd party packages to generate sound using synthesizers:
 * ALSA support is mandatory. You need to install the [ALSA library](https://repology.org/projects/?search=alsa) development package

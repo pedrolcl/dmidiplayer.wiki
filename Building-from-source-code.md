@@ -30,12 +30,12 @@ $ cd drumstick
 $ mkdir build
 ~~~
 
-Second, call CMake with the arguments you prefer.  For instance, if you have Qt 5.15.10 installed at your home directory (`~/Qt/5.15.10/gcc_64`). There are many other cmake [options](https://cmake.org/cmake/help/latest/manual/cmake.1.html#options) that you may add.
+Second, call CMake with the arguments you prefer.  For instance, if you have Qt6 installed at your home directory (`~/Qt/6.8.1/gcc_64`). There are many other cmake [options](https://cmake.org/cmake/help/latest/manual/cmake.1.html#options) that you may add.
 
 ~~~
 $ pwd
 /home/username/projects/drumstick/
-$ cmake -S . -B build/ -DCMAKE_PREFIX_PATH=~/Qt/5.15.10/gcc_64 -DCMAKE_BUILD_TYPE=Debug
+$ cmake -S . -B build/ -DCMAKE_BUILD_TYPE=Debug -DCMAKE_PREFIX_PATH:STRING="$HOME/Qt/6.8.1/gcc_64;$HOME/Fluidsynth3;$HOME/Sonivox"
 ...
 -- Configuring done
 -- Generating done
@@ -84,30 +84,37 @@ Second, invoke cmake providing the Qt5 and Drumstick directories (unless you hav
 ~~~
 $ pwd
 /home/username/projects/dmidiplayer
-$ cmake -S . -B build/ -DCMAKE_PREFIX_PATH=~/Qt/5.15.10/gcc_64 -DCMAKE_BUILD_TYPE=Debug -DDrumstick_DIR=~/projects/drumstick/build
--- The CXX compiler identification is GNU 7.4.1
--- Check for working CXX compiler: /usr/bin/c++
--- Check for working CXX compiler: /usr/bin/c++ -- works
+$ cmake -S . -B build/ -DCMAKE_PREFIX_PATH=~/Qt/6.8.1/gcc_64 -DCMAKE_BUILD_TYPE=Debug -DDrumstick_DIR=~/projects/drumstick/build
+-- The CXX compiler identification is GNU 12.3.1
 -- Detecting CXX compiler ABI info
 -- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
--- dmidiplayer v0.1
+-- Current revision (Git) is add112c
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found OpenGL: /usr/lib64/libOpenGL.so   
+-- Found WrapOpenGL: TRUE  
+-- Found XKB: /usr/lib64/libxkbcommon.so (found suitable version "1.4.1", minimum required is "0.5.0") 
+-- Found WrapVulkanHeaders: /usr/include  
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE  
+-- Found Cups: /usr/lib64/libcups.so (found version "2.4.7") 
+-- Drumstick MIDI File Player v1.7.5
      install prefix: /usr/local
      Build configuration: Debug
+     Operating System: Linux
      Processor: x86_64
-     Qt5: 5.15.10
-     D-Bus support: ON
-     Drumstick: 2.8.0
--- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
--- Program pkg-config v0.29.2 found (/usr/bin/pkg-config)
--- Checking for module 'xcb'
---   Found xcb, version 1.13
--- Found XCB development libs v1.13
--- XSLTPROC Found: /usr/bin/xsltproc
--- Configuring done
--- Generating done
--- Build files have been written to: /home/username/projects/dmidiplayer/build
+     Qt Version: 6.8.1
+     Drumstick Version: 2.10.0
+     Uchardet Version: 0.0.8
+-- Found Git: /usr/bin/git (found version "2.42.0") 
+-- Configuring done (1.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/username/Projects/dmidiplayer/build
 
 $ cmake --build build/
 [...]
